@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 0.1.1, December 2, 2026 (Chicago time).** [GitHub release](https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928/releases/tag/v0.1.1) · [Release record](ADMISSION.md)
+**Status: version 0.1.1 archived on Zenodo, December 2, 2026 (Chicago time).** [GitHub release](https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928/releases/tag/v0.1.1) · [Version DOI](https://doi.org/10.5281/zenodo.24765370) · [All versions](https://doi.org/10.5281/zenodo.24765369) · [Release record](ADMISSION.md)
 
 Independent expert peer review remains outstanding. [Paper](paper/main.pdf) · [TeX source](paper/main.tex) · [Preceding odd-power construction](https://github.com/jeff-kline/odd-powers-skew-conference-hadamard/releases/tag/v0.1.0)
 

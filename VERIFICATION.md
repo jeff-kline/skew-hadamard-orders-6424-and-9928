@@ -9,3 +9,7 @@ From the repository root run `sh verify.sh`. It uses Ruby (standard library), PA
 The reading copy with the revised abstract has SHA-256 `9014dadfdb00724ed58aa75db9fd73b68d980234eafdba6cf1546ac2d673916d`.
 
 The prime-field generator and packed checker are reproduced from the accompanying code of the odd-power paper, version 0.1.0, under GPL-3.0-only. The width-73 certificate identifies the additional input. [Earlier release](https://doi.org/10.5281/zenodo.24759475)
+
+## Version 0.1.1 archive
+
+Two GitHub API downloads of the tagged archive agreed before publication. The ZIP downloaded from Zenodo matched those 189,394 bytes and its advertised MD5 `7e6bb3a382154fe73d5e638a2467357f`. Its SHA-256 is `c1c1f77dc1cb9aba8dc1e368c6ebb7828d1626d05d280ea3c4e3c4050061561b`. All 17 file hashes in the archived manifest passed. A clean extraction of the tag rebuilt the PDF and reproduced both recorded matrix checks. [Version DOI](https://doi.org/10.5281/zenodo.24765370)

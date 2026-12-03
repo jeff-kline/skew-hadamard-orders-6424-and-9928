@@ -3,6 +3,8 @@ message: "Please cite the note and identify the version used."
 title: "Skew Hadamard matrices of orders 6424 and 9928"
 type: software
 version: "0.1.1"
+date-released: 2026-12-03
+doi: "10.5281/zenodo.24765370"
 repository-code: "https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928"
 authors:
   - family-names: Kline
