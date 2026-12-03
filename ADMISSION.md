@@ -1,5 +1,7 @@
 # Release record
 
+Version 0.1.1 includes the revised abstract and README. The archive route is the Zenodo GitHub integration.
+
 Version 0.1.0 was published on GitHub on December 2, 2026 (Chicago time), at commit `a4dd87451c2b8a66fc97604fc7e6521f6f3f304d`. Current verdict: **NOT YET ADMITTED**. [Tagged release](https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928/releases/tag/v0.1.0)
 
 | Gate | Status | Evidence |

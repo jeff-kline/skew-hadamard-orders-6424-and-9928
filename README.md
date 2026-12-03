@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 0.1.0 published on GitHub December 2, 2026 (Chicago time).** [GitHub release](https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928/releases/tag/v0.1.0) · [Release record](ADMISSION.md)
+**Status: version 0.1.1, December 2, 2026 (Chicago time).** [GitHub release](https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928/releases/tag/v0.1.1) · [Release record](ADMISSION.md)
 
 Independent expert peer review remains outstanding. [Paper](paper/main.pdf) · [TeX source](paper/main.tex) · [Preceding odd-power construction](https://github.com/jeff-kline/odd-powers-skew-conference-hadamard/releases/tag/v0.1.0)
 
@@ -22,4 +22,4 @@ Run `make paper` with pdfLaTeX to rebuild the two-page note. Run `make verify` w
 
 Jeffery Kline directed the work and used AI in deriving, checking and writing it. The paper and code are available under GPL-3.0-only. [Review record](audit/LEDGER.md) · [License](LICENSE)
 
-For citation use Jeffery Kline, *Skew Hadamard matrices of orders 6424 and 9928*, v0.1.0. [Citation metadata](CITATION.cff) · [Correction policy](CORRECTIONS.md)
+For citation use Jeffery Kline, *Skew Hadamard matrices of orders 6424 and 9928*, v0.1.1. [Citation metadata](CITATION.cff) · [Correction policy](CORRECTIONS.md)

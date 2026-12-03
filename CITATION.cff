@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the note and identify the version used."
 title: "Skew Hadamard matrices of orders 6424 and 9928"
 type: software
-version: "0.1.0"
+version: "0.1.1"
 repository-code: "https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928"
 authors:
   - family-names: Kline

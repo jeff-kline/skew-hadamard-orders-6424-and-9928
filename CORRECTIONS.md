@@ -1,5 +1,7 @@
 # Corrections and versions
 
+Version 0.1.1 includes the revised two-page note and README. Both openings cite Cati and Pasechnik’s Table 5 and identify the improved exponent bound for 803. [Version 0.1.1](https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928/releases/tag/v0.1.1)
+
 December 2, 2026 (Chicago time). Version 0.1.0 appeared on GitHub. The subsequent README and abstract revision brings the Table 5 comparison from page 2 into both openings and cites the entry for 803. [Original release and PDF](https://github.com/jeff-kline/skew-hadamard-orders-6424-and-9928/releases/tag/v0.1.0)
 
 Report corrections through the repository issue tracker. A dated correction will identify the affected theorem, table entry, source or verification command. Substantive changes receive a new version. A superseded or withdrawn version retains its tag and archive, and the living repository identifies the reason and the replacement when available.
