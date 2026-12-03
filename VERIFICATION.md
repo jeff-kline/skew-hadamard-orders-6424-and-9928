@@ -1,0 +1,9 @@
+# Verification
+
+From the repository root run `sh verify.sh`. It uses Ruby (standard library), PARI/GP and a C++20 compiler. It runs the two matrix checks sequentially, in temporary storage. The packaged coset lists determine all entries. Compare standard output to [the transcript](evidence/verified.log).
+
+1. The Ruby generator verifies the coset partition, all printed autocorrelations, both sumsets in the translation argument, row sums, the two skew words and the full four-word identity. It writes the phases of the order-146 conference matrix.
+2. The C++ checker verifies every seed phase, its transpose relation and the complete conference Gram. PARI/GP generates the three real inner blocks for each prime field. The checker assembles the real sign matrix, examines its entire transpose relation, and checks every Gram entry in one triangle including its diagonal using integer dot products. Symmetry of the Gram covers the other triangle.
+3. Run `make paper` to rebuild the two-page PDF with pdfLaTeX. The release uses the default Computer Modern fonts and a fixed timestamp.
+
+The prime-field generator and packed checker are reproduced from the accompanying code of the odd-power paper, version 0.1.0, under GPL-3.0-only. The width-73 certificate identifies the additional input. [Earlier release](https://doi.org/10.5281/zenodo.24759475)

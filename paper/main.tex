@@ -1,0 +1,110 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{iftex}
+\ifPDFTeX\input{glyphtounicode}\pdfgentounicode=1\fi
+\newcommand{\Z}{\mathbb Z}
+% OT1 has no D with stroke. Draw its bar in the current face and tag the Unicode letter.
+\newcommand{\DjokovicName}{\leavevmode\pdfliteral direct {/Span << /ActualText <FEFF0110> >> BDC}\rlap{\raisebox{.34em}{\hspace{.01em}\rule{.43em}{.045em}}}D\pdfliteral direct {EMC}okovi\'c}
+\title{Skew Hadamard matrices of orders 6424 and 9928}
+\author{Jeffery Kline}
+\date{December 2, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct real skew Hadamard matrices of orders 6424 and 9928.
+In \DjokovicName's construction of order 292, we replace one word of length 73
+by a skew word with the same periodic autocorrelation. The resulting
+two skew words give a quaternary conference matrix of order 146.
+Applying the earlier transfer with fields of orders 43 and 67 gives
+the two stated orders.
+\end{abstract}
+
+\section*{One replacement at width 73}
+For a sign word $W$ on $G=\Z/73\Z$, write
+$C_W(t)=\sum_{x\in G} W(x)W(x+t)$. Call $W$ skew if $W(0)=1$ and
+$W(-x)=-W(x)$ for $x\ne0$. \DjokovicName\ used four words $A,B,C,D$ whose
+autocorrelations sum to zero off the origin. His first word $A$ is skew,
+which suffices in the Goethals--Seidel array for order $4\cdot73=292$
+\cite[Sec.~2]{dj}. The conference construction used below requires a
+second skew word.
+
+Let $K=\langle2\rangle\subset G^\times$, of order nine. In the table a
+representative $r$ puts $-1$ on the coset $rK$; every other entry is
+$+1$. We have negated \DjokovicName's fourth word, which preserves its
+autocorrelation. The right columns give $C_W(t)$ for the four indicated lags.
+\begin{center}
+\begin{tabular}{@{}llrrrr@{}}\toprule
+ & Negative coset representatives & $1$ & $3$ & $5$ & $11$\\\midrule
+$A$ & $5,9,11,25$     & $-7$ & $-7$ & 1 & 9\\
+$B$ & $11,13,17,25$   & 17 & $-7$ & 1 & $-15$\\
+$B'$ & $1,3,5,11$     & 17 & $-7$ & 1 & $-15$\\
+$C$ & $5,9,13,17$     & $-7$ & 5 & $-3$ & 1\\
+$D$ & $5,9,11,17,25$  & $-3$ & 9 & 1 & 5\\\bottomrule
+\end{tabular}
+\end{center}
+
+The pairs of opposite cosets have representatives $(1,9)$, $(3,25)$,
+$(5,17)$ and $(11,13)$. Both $A$ and $B'$ take one negative coset
+from each pair, so both are skew. Autocorrelation is constant on each
+coset and unchanged by reversing the lag. The four columns therefore
+cover all 72 nonzero lags. To check an entry with negative set $E$, use
+$C_W(t)=73-4|E|+4|E\cap(E+t)|$. At zero every row gives 73. Hence
+$B'$ and $B$ have the same autocorrelation at every lag, and the four
+rows $A,B',C,D$ still sum to zero in each nonzero-lag column.
+
+\newpage
+\section*{The two orders}
+Use the same letters for the circulant matrices of the four words, indexed
+by column minus row. Put $P=A-I$, $Q=B'-I$ and let $R$ negate indices.
+The two-skew-word construction of \cite[Sec.~2]{odd} gives
+\[
+ U=\frac{1}{1+i}
+ \begin{pmatrix}
+ P+iQ^{T} & CR-iD\\
+ -(CR-iD)^T & P+iQ
+ \end{pmatrix}.
+\]
+The hypotheses are precisely the skewness and four-row autocorrelation
+identity verified on page~1. Thus $U^T=-U$, its diagonal is zero, its
+off-diagonal entries are fourth roots of unity and $UU^*=145I_{146}$.
+By \cite[Thm.~1]{real}, such a seed gives a real skew Hadamard matrix
+of order $146(q+1)$ for every prime power $q\equiv3\pmod4$. The primes
+43 and 67 give, respectively,
+\[
+ 146\cdot44=6424,\qquad 146\cdot68=9928.
+\]
+The accompanying verifier constructs both sign matrices and checks
+$H+H^T=2I$ and $HH^T=NI$ at each order $N$.
+
+\section*{Relation to the earlier papers}
+The December~1 field construction \cite{field} used orders
+$(p+1)(q+1)$ with prime powers $p\equiv5\pmod8$ and $q\equiv3\pmod4$.
+For 6424 the only even outer factors with an eligible inner field are
+146 and 1606; for 9928 they are 146 and 2482. Subtracting one gives
+$145=5\cdot29$, $1605=3\cdot5\cdot107$ or $2481=3\cdot827$.
+None is a prime power. The December~2 transfer \cite{real} accepts the
+order-146 seed directly. The explicit seed list in the odd-power
+paper \cite[Sec.~2]{odd} omits width 73. Translating the original words cannot supply a second skew word: for the negative set $E$
+of either $B$ or $C$, direct addition gives $E+E=G$, so every possible
+center $c$ has $2c\in E+E$. The fourth word has absolute sum 17,
+whereas a skew word has sum 1. Replacing $B$ by $B'$ supplies the
+missing input at exponent one.
+
+Cati and Pasechnik's Table~5 \cite{cp} records $803(4)$, corresponding
+to $16\cdot803=12848$; the first construction gives $8\cdot803=6424$.
+The odd part of $9928=8\cdot1241$ exceeds the table's cutoff of 999.
+The comparison establishes the stated table improvement at 6424; historical priority at either order is unverified.
+
+\small\raggedright
+\begin{thebibliography}{5}\setlength{\itemsep}{0pt}
+\bibitem{dj} D.~\v{Z}.~\DjokovicName, \emph{Hadamard matrices: skew of orders
+276, 292 and symmetric 372}, \href{https://arxiv.org/abs/2301.02751v3}{arXiv:2301.02751v3} (2024).
+\bibitem{field} J.~Kline, \emph{Skew Hadamard matrices of order
+$(p+1)(q+1)$}, v0.1.0, \href{https://doi.org/10.5281/zenodo.24735229}{doi:10.5281/zenodo.24735229} (2026).
+\bibitem{real} J.~Kline, \emph{Real skew Hadamard matrices from quaternary conference matrices}, v0.2.0, \href{https://doi.org/10.5281/zenodo.24750060}{doi:10.5281/zenodo.24750060} (2026).
+\bibitem{odd} J.~Kline, \emph{Odd powers of skew-symmetric quaternary conference matrices}, v0.1.0, \href{https://doi.org/10.5281/zenodo.24759475}{doi:10.5281/zenodo.24759475} (2026).
+\bibitem{cp} M.~Cati and D.~V.~Pasechnik, \emph{A database of constructions of Hadamard matrices}, \href{https://arxiv.org/abs/2411.18897v2}{arXiv:2411.18897v2} (2025), Table~5.
+\end{thebibliography}
+\end{document}
