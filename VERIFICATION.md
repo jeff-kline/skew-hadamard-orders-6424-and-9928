@@ -6,7 +6,7 @@ From the repository root run `sh verify.sh`. It uses Ruby (standard library), PA
 2. The C++ checker verifies every seed phase, its transpose relation and the complete conference Gram. PARI/GP generates the three real inner blocks for each prime field. The checker assembles the real sign matrix, examines its entire transpose relation, and checks every Gram entry in one triangle including its diagonal using integer dot products. Symmetry of the Gram covers the other triangle.
 3. Run `make paper` to rebuild the two-page PDF with pdfLaTeX. The release uses the default Computer Modern fonts and a fixed timestamp.
 
-The reading copy with the revised abstract has SHA-256 `9014dadfdb00724ed58aa75db9fd73b68d980234eafdba6cf1546ac2d673916d`.
+The living reading copy with the version DOI on the title page has SHA-256 `56a5d5e6ae1ab893b911d62b3dabaf8d0b2ec24a8bee6d086c73702d4bc8ed7b`. The archived reading copy with the revised abstract has SHA-256 `9014dadfdb00724ed58aa75db9fd73b68d980234eafdba6cf1546ac2d673916d`.
 
 The prime-field generator and packed checker are reproduced from the accompanying code of the odd-power paper, version 0.1.0, under GPL-3.0-only. The width-73 certificate identifies the additional input. [Earlier release](https://doi.org/10.5281/zenodo.24759475)
 
